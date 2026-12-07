@@ -10,3 +10,5 @@ Web de omerongus: https://omerongus.github.io/
 - `style.css`: estilos
 
 No hay nada que compilar: al guardar un cambio en `main`, GitHub Pages lo publica.
+
+Para agregar una noticia, copiar un bloque `<article>` de la sección Noticias en `index.html` y su traducción en `en/index.html`. La más nueva va primero.
