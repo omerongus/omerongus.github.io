@@ -23,7 +23,12 @@
 <body>
   <a class="skip" href="#main">Saltar el juego</a>
   <header>
-    <a class="brand" href="./">omerongus</a>
+    <a class="brand" href="./">omerongus GameDevs</a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#about">Sobre nosotros</a>
+      <a href="#news">Noticias</a>
+      <a href="#games">Juegos</a>
+    </nav>
     <nav aria-label="Idioma">
       <a href="./" lang="es" hreflang="es" aria-current="page" aria-label="Español">ES</a>
       <a href="en/" lang="en" hreflang="en" aria-label="English">EN</a>
@@ -45,10 +50,20 @@
   </section>
 
   <main id="main" tabindex="-1">
-    <section class="about">
+    <section class="about" id="about">
       <h1>Somos un grupo de desarrolladores de juegos.</h1>
+      <h2>Sobre nosotros</h2>
+      <p>En omerongus GameDevs creamos videojuegos. Acá mismo hay uno para probar: las letras de nuestro nombre, al principio de la página, se encienden al saltar sobre ellas.</p>
     </section>
-    <section class="games" aria-labelledby="games-title">
+    <section class="news" id="news" aria-labelledby="news-title">
+      <h2 id="news-title">Noticias</h2>
+      <article>
+        <time datetime="2026-12-07">7 de diciembre de 2026</time>
+        <h3>Estrenamos nuestra web</h3>
+        <p>Ya tenemos página propia, en español y en inglés, con un minijuego en la portada.</p>
+      </article>
+    </section>
+    <section class="games" id="games" aria-labelledby="games-title">
       <h2 id="games-title">Juegos</h2>
       <div id="repos" aria-live="polite"><p>Nuestros proyectos están en GitHub.</p></div>
     </section>
