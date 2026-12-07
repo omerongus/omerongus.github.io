@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>omerongus | Game development</title>
+  <meta name="description" content="We are omerongus, a group of game developers.">
+  <meta name="theme-color" content="#ffcf33">
+  <meta property="og:title" content="omerongus">
+  <meta property="og:description" content="We are a group of game developers.">
+  <meta property="og:url" content="https://omerongus.github.io/en/">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://omerongus.github.io/en/">
+  <link rel="alternate" hreflang="es" href="https://omerongus.github.io/">
+  <link rel="alternate" hreflang="en" href="https://omerongus.github.io/en/">
+  <link rel="alternate" hreflang="x-default" href="https://omerongus.github.io/">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../style.css">
+  <script src="../i18n.js" defer></script>
+  <script src="../game.js" defer></script>
+  <script src="../repos.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip the game</a>
+  <header>
+    <a class="brand" href="./">omerongus</a>
+    <nav aria-label="Language">
+      <a href="../" lang="es" hreflang="es" aria-label="Español">ES</a>
+      <a href="./" lang="en" hreflang="en" aria-current="page" aria-label="English">EN</a>
+    </nav>
+  </header>
+
+  <section class="game" aria-label="Minigame">
+    <div class="hud">
+      <p id="status" role="status"></p>
+      <button id="restart" type="button" hidden>Play again</button>
+    </div>
+    <canvas id="stage" tabindex="0" role="img" aria-label="Minigame: jump on the letters of omerongus to light them up. Arrow keys to move, space to jump."></canvas>
+    <div class="pad">
+      <button type="button" data-key="left" aria-label="Left">←</button>
+      <button type="button" data-key="right" aria-label="Right">→</button>
+      <button type="button" data-key="drop" aria-label="Drop down">↓</button>
+      <button type="button" data-key="jump" class="jump">Jump</button>
+    </div>
+  </section>
+
+  <main id="main" tabindex="-1">
+    <section class="about">
+      <h1>We are a group of game developers.</h1>
+    </section>
+    <section class="games" aria-labelledby="games-title">
+      <h2 id="games-title">Games</h2>
+      <div id="repos" aria-live="polite"><p>Our projects are on GitHub.</p></div>
+    </section>
+  </main>
+
+  <footer><a href="https://github.com/omerongus">github.com/omerongus</a></footer>
+</body>
+</html>
