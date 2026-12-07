@@ -78,3 +78,22 @@ h2 { margin-bottom: 16px; color: var(--sun); font-size: clamp(28px, 4vw, 48px); 
 
 footer { margin-top: auto; padding: 8px var(--side) 40px; background: var(--ink); color: var(--white); }
 footer a { display: inline-block; padding: 8px 0; }
+header { gap: 12px 28px; }
+.brand { font-size: clamp(18px, 5.6vw, 24px); white-space: nowrap; }
+.links { display: none; gap: 4px; margin-left: auto; border: 0; }
+.links a { border-radius: 8px; }
+@media (min-width: 700px) { .links { display: flex; } }
+
+.about h2 { margin-top: clamp(40px, 6vw, 72px); color: var(--ink); }
+.about p, .news p { margin: 0; max-width: 60ch; }
+.news { padding: clamp(48px, 7vw, 96px) var(--side); background: var(--sun); }
+.news h2 { color: var(--ink); }
+.news article { padding: 24px 0; border-top: 3px solid var(--ink); }
+.news h3 { margin: 4px 0 8px; font-size: 24px; }
+
+@media (max-width: 359px) {
+  nav a { padding: 6px 8px; }
+  .pad { gap: 8px; }
+  .pad button { min-width: 50px; }
+  .pad .jump { min-width: 80px; }
+}
