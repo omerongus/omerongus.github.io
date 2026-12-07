@@ -1,0 +1,80 @@
+:root {
+  --sun: #ffcf33;
+  --ink: #221a4d;
+  --grass: #12a36f;
+  --white: #ffffff;
+  --side: clamp(16px, 4vw, 56px);
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 64px; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: var(--ink);
+  color: var(--ink);
+  font: 18px/1.5 "Trebuchet MS", "Avenir Next", Avenir, "Segoe UI", sans-serif;
+}
+a { color: inherit; text-underline-offset: 0.2em; }
+:focus-visible { outline: 4px solid #2f55f5; outline-offset: 2px; }
+canvas:focus-visible { outline-offset: -4px; }
+
+.skip { position: fixed; left: 16px; top: -80px; z-index: 3; padding: 10px 16px; background: var(--white); }
+.skip:focus { top: 8px; }
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px var(--side);
+  background: var(--sun);
+}
+.brand { font-size: 24px; font-weight: 700; text-decoration: none; }
+nav { display: flex; border: 3px solid var(--ink); border-radius: 8px; overflow: hidden; }
+nav a { padding: 6px 14px; min-height: 40px; font-weight: 700; text-decoration: none; }
+nav a:hover { background: var(--white); }
+nav a[aria-current] { background: var(--ink); color: var(--white); }
+nav a:focus-visible { outline-offset: -5px; }
+
+.game { background: var(--sun); overflow: hidden; }
+.hud { min-height: 60px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; padding: 8px var(--side); }
+.hud p { margin: 0; }
+canvas { display: block; width: 100%; }
+
+button {
+  min-height: 44px;
+  padding: 6px 18px;
+  border: 0;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--white);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+button:active { background: #2f55f5; }
+[hidden] { display: none; }
+
+.pad { display: none; gap: 12px; padding: 4px var(--side) 20px; background: var(--grass); }
+.pad button { min-width: 56px; min-height: 60px; padding: 6px 10px; font-size: 22px; touch-action: none; user-select: none; -webkit-user-select: none; }
+.pad .jump { margin-left: auto; min-width: 104px; }
+@media (pointer: coarse), (max-width: 699px) { .pad { display: flex; } }
+
+.about { background: var(--white); padding: clamp(56px, 9vw, 128px) var(--side); }
+h1, h2, h3 { margin: 0; line-height: 1.1; text-wrap: balance; }
+h1 { max-width: 16ch; font-size: clamp(36px, 6.4vw, 88px); letter-spacing: -0.02em; }
+
+.games { background: var(--ink); color: var(--white); padding: clamp(48px, 7vw, 96px) var(--side); }
+.games :focus-visible, footer :focus-visible { outline-color: var(--sun); }
+h2 { margin-bottom: 16px; color: var(--sun); font-size: clamp(28px, 4vw, 48px); }
+.games p { margin: 0; max-width: 60ch; }
+.games ul { margin: 0; padding: 0; list-style: none; }
+.games li { padding: 24px 0; border-top: 3px solid #51478c; overflow-wrap: anywhere; }
+.games li a { display: inline-block; margin: 8px 16px 0 0; font-weight: 700; }
+
+footer { margin-top: auto; padding: 8px var(--side) 40px; background: var(--ink); color: var(--white); }
+footer a { display: inline-block; padding: 8px 0; }
